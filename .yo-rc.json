@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.3",
+    "sdksVersions": {},
+    "version": "1.23.1",
+    "libraryName": "git-hub-hello-world",
+    "libraryId": "5ef3b039-3700-4dcd-a72a-521ef67b0feb",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "GitHubHelloWorld",
+    "solutionShortDescription": "GitHubHelloWorld description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

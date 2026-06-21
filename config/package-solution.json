@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "git-hub-hello-world-client-side-solution",
+    "id": "5ef3b039-3700-4dcd-a72a-521ef67b0feb",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "GitHubHelloWorld description"
+      },
+      "longDescription": {
+        "default": "GitHubHelloWorld description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "git-hub-hello-world Feature",
+        "description": "The feature that activates elements of the git-hub-hello-world solution.",
+        "id": "9a77f3ab-8b9a-46c5-8629-cbae5ab65892",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/git-hub-hello-world.sppkg"
+  }
+}
